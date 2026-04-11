@@ -1,0 +1,46 @@
+.viewport {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 200;
+  max-width: 380px;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elev);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-2);
+  animation: fadeIn 0.18s ease-out;
+}
+
+.success { border-color: var(--border-brand); color: var(--brand-300); }
+.error { border-color: rgba(239, 68, 68, 0.4); color: var(--danger); }
+.info { border-color: rgba(56, 189, 248, 0.4); color: var(--info); }
+
+.msg {
+  flex: 1;
+  font-size: 13px;
+  color: var(--fg);
+}
+
+.close {
+  background: transparent;
+  border: none;
+  color: var(--fg-dim);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close:hover { background: var(--bg-hover); color: var(--fg); }

@@ -1,0 +1,61 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg-muted);
+}
+
+.field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition);
+}
+
+.field:focus-within {
+  border-color: var(--brand-500);
+  box-shadow: 0 0 0 3px rgba(63, 224, 122, 0.18);
+  background: var(--bg-3);
+}
+
+.errorField {
+  border-color: var(--danger);
+}
+
+.select {
+  flex: 1;
+  height: 42px;
+  padding: 0 38px 0 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--fg);
+  font-size: 14px;
+  width: 100%;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select option {
+  background: var(--bg-2);
+  color: var(--fg);
+}
+
+.chevron {
+  position: absolute;
+  right: 12px;
+  pointer-events: none;
+  color: var(--fg-dim);
+}
+
+.hint { font-size: 12px; color: var(--fg-dim); }
+.error { font-size: 12px; color: var(--danger); }

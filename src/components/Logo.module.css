@@ -1,0 +1,29 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 30px;
+  height: 34px;
+  filter: drop-shadow(0 2px 8px rgba(44, 185, 137, 0.25));
+}
+
+.mark img {
+  display: block;
+  user-select: none;
+}
+
+.text {
+  font-family: var(--font-brand, var(--font-sans));
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  line-height: 1;
+}

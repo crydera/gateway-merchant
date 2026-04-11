@@ -1,0 +1,192 @@
+
+
+:root {
+
+  --brand-50: #e8fff1;
+  --brand-100: #c2ffd9;
+  --brand-200: #88ffb8;
+  --brand-300: #4cf28e;
+  --brand-400: #3fe07a;
+  --brand-500: #22c55e;
+  --brand-600: #16a34a;
+  --brand-700: #0f7c38;
+  --brand-800: #0a5a29;
+  --brand-900: #073a1c;
+
+  --bg-base: #06090a;
+  --bg-1: #0a0f0c;
+  --bg-2: #0f1612;
+  --bg-3: #131c17;
+  --bg-elev: #18221c;
+  --bg-hover: #1d2922;
+
+  --border: #1f2a24;
+  --border-strong: #2a3a32;
+  --border-brand: rgba(63, 224, 122, 0.32);
+
+  --fg: #e6f5ec;
+  --fg-muted: #93a89c;
+  --fg-dim: #5e7268;
+  --fg-on-brand: #06090a;
+
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.12);
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.12);
+  --success: var(--brand-400);
+  --success-bg: rgba(63, 224, 122, 0.14);
+  --info: #38bdf8;
+  --info-bg: rgba(56, 189, 248, 0.12);
+
+  --glow: 0 0 0 1px var(--border-brand), 0 8px 30px -8px rgba(63, 224, 122, 0.35);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  --shadow-3: 0 16px 48px -16px rgba(0, 0, 0, 0.7);
+  --gradient-brand: linear-gradient(135deg, var(--brand-400) 0%, var(--brand-600) 100%);
+  --gradient-bg: radial-gradient(1200px 600px at 80% -10%, rgba(34, 197, 94, 0.10), transparent 60%),
+                 radial-gradient(900px 500px at -10% 110%, rgba(34, 197, 94, 0.07), transparent 55%),
+                 var(--bg-base);
+
+  --sidebar-w: 248px;
+
+  --header-h: 74px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  --font-sans: "Inter", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  --transition: 160ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--gradient-bg);
+  color: var(--fg);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--brand-400);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--brand-300);
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 28px; }
+h2 { font-size: 22px; }
+h3 { font-size: 18px; }
+h4 { font-size: 15px; }
+
+p { margin: 0; }
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+  background-clip: padding-box;
+}
+
+::selection {
+  background: rgba(63, 224, 122, 0.3);
+  color: var(--fg);
+}
+
+.mono { font-family: var(--font-mono); }
+.text-muted { color: var(--fg-muted); }
+.text-dim { color: var(--fg-dim); }
+.text-brand { color: var(--brand-400); }
+.text-danger { color: var(--danger); }
+.text-success { color: var(--success); }
+
+.row { display: flex; }
+.col { display: flex; flex-direction: column; }
+.gap-1 { gap: 4px; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
+.gap-4 { gap: 16px; }
+.gap-5 { gap: 20px; }
+.gap-6 { gap: 24px; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.flex-1 { flex: 1; }
+.w-full { width: 100%; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.fade-in {
+  animation: fadeIn 0.24s ease-out;
+}

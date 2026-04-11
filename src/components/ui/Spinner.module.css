@@ -1,0 +1,20 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--fg-muted);
+}
+
+.spin {
+  animation: spin 0.85s linear infinite;
+  color: var(--brand-400);
+}
+
+.label { font-size: 13px; }

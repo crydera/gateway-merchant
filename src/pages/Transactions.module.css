@@ -1,0 +1,130 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.summary {
+  text-align: right;
+}
+
+.summaryLabel {
+  display: block;
+  font-size: 11px;
+  color: var(--fg-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.summaryValue {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--brand-300);
+  font-family: var(--font-mono);
+  letter-spacing: -0.01em;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 180px 220px;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 880px) {
+  .filters { grid-template-columns: 1fr; }
+}
+
+.searchInput, .filterSelect { margin-bottom: 0; }
+
+.tableWrap {
+  overflow-x: auto;
+  margin: 0 -20px -20px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 880px;
+}
+
+.table thead {
+  background: var(--bg-base);
+}
+
+.table th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--fg-muted);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+.table th:first-child { padding-left: 20px; }
+.table th:last-child { padding-right: 20px; }
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.table td:first-child { padding-left: 20px; }
+.table td:last-child { padding-right: 20px; }
+
+.table tbody tr {
+  transition: background var(--transition);
+}
+
+.table tbody tr:hover {
+  background: var(--bg-elev);
+}
+
+.typeIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.in { background: var(--success-bg); color: var(--brand-300); }
+.out { background: var(--danger-bg); color: var(--danger); }
+
+.amountCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.amount {
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.amountUsd {
+  font-size: 11px;
+  color: var(--fg-muted);
+}
+
+.walletLabel {
+  font-size: 13px;
+  color: var(--fg);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+  max-width: 200px;
+}
+
+.tableMono { font-size: 12px; color: var(--fg-muted); }
+
+.date { font-size: 12px; color: var(--fg-muted); white-space: nowrap; }

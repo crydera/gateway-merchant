@@ -1,0 +1,102 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 1100px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.maxBtn {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  color: var(--brand-300);
+  font-weight: 600;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+  margin-right: 6px;
+}
+
+.maxBtn:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-brand);
+}
+
+.hint { font-size: 12px; color: var(--fg-dim); margin-top: 4px; display: block; }
+
+.feeNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--warning);
+  padding: 8px 10px;
+  background: var(--warning-bg);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: var(--radius-md);
+}
+
+.error {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--danger-bg);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.summaryTitle { font-size: 15px; font-weight: 600; margin-bottom: 14px; }
+
+.summaryBox {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  background: var(--bg-base);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.summaryRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.summaryLabel { font-size: 14px; font-weight: 600; color: var(--fg); }
+.summarySub { font-size: 12px; color: var(--fg-muted); margin-top: 2px; }
+
+.kv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--fg-muted);
+}
+
+.kv strong { color: var(--fg); font-weight: 600; word-break: break-all; max-width: 65%; text-align: right; }
+
+.kvTotal {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.kvTotal strong { color: var(--brand-300); font-size: 16px; font-family: var(--font-mono); }
